@@ -1,4 +1,4 @@
-[[[http://ignite.viur.is/static/meta/favicon-230x230.png|alt="VIUR Logo"|height=210px|width=210px]]](http://ignite.viur.is)
+[[[https://avatars1.githubusercontent.com/u/26744782?s=210&v=4|alt="VIUR Logo"|height=210px|width=210px]]](https://www.viur.is)
 
 ViUR Ignite Documentation
 ===============
